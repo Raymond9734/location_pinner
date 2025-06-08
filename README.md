@@ -2,7 +2,7 @@
 
 A web application for pinning and managing locations across Kenya. Users can create accounts, add locations, view other users' locations, and manage their own pins on an interactive map.
 
-> 🚀 **for the live application [Click here](https://in-p.up.railway.app/)**
+
 
 ## Features
 
